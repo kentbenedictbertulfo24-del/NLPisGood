@@ -18,6 +18,7 @@ DECODING_CONFIGS = [
     {"name": "greedy", "do_sample": False},
     {"name": "top_k_50_temp_0.8", "do_sample": True, "top_k": 50, "temperature": 0.8},
     {"name": "top_p_0.9_temp_0.8", "do_sample": True, "top_p": 0.9, "temperature": 0.8},
+    {"name": "beam_search_4", "do_sample": False, "num_beams": 4},
 ]
 
 

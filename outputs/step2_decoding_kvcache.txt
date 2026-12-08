@@ -2,17 +2,19 @@
 
 
 PROMPT: Ang komunidad sa Sugbo nagtinabangay aron
-  [greedy] -> Ang komunidad sa Sugbo nagtinabangay aron sa pagtong mga kini sa pagtong mga kini sa pagtong mga kini sa pagtong mga kini sa pagtong mga kini
-  [top_k_50_temp_0.8] -> Ang komunidad sa Sugbo nagtinabangay aron ang sa pagpagdumang panglanab. Usa ka mga kosuha ni Luka. Kato ang nipatong ug mga kangil
-  [top_p_0.9_temp_0.8] -> Ang komunidad sa Sugbo nagtinabangay aron ug mga nga mga kini.Si Wabong nga iyang mga kini.Kala ang pagbigit.Nakutag-on nga
+  [greedy] -> Ang komunidad sa Sugbo nagtinabangay aron sa pagtong nga kon mga kon mga kon mga kon mga kon mga kon mga kon mga kon mga kon
+  [top_k_50_temp_0.8] -> Ang komunidad sa Sugbo nagtinabangay aron sa MALP.Ang mag-iktahig ang kon ang mga mag-ang mga mga mga mag-ang nila sa kon sa mga mong
+  [top_p_0.9_temp_0.8] -> Ang komunidad sa Sugbo nagtinabangay aron sa panganay og napan sa Pagpon.Nipatin nga gikan sa pagpon sa pagpon nga pagpon nga pagpon sa
+  [beam_search_4] -> Ang komunidad sa Sugbo nagtinabangay aron nga nagtong mga nagtong mga nagtong mga nagtong mga nagtong mga nagtong mga nag
 
 PROMPT: Sa panahon sa kusog nga ulan, kinahanglan nga
-  [greedy] -> Sa panahon sa kusog nga ulan, kinahanglan nga kusog nga kusog nga kusog nga kusog nga kusog nga kusog nga kusog nga kusog nga
-  [top_k_50_temp_0.8] -> Sa panahon sa kusog nga ulan, kinahanglan nga pa pa sa bihang kini, nakatik niini sa dang nga dili sa pagpag-apit sa tasod nga nagpakot sa
-  [top_p_0.9_temp_0.8] -> Sa panahon sa kusog nga ulan, kinahanglan nga nagpakulang ang siya ang kunahanglan nga nga usa ka ka kawatul ang usa ka kawatulang.Ang kawat
+  [greedy] -> Sa panahon sa kusog nga ulan, kinahanglan nga kapatag sa kapatag sa kapatag sa kapatag sa kapatag sa kapatag sa kapatag sa kapatag sa
+  [top_k_50_temp_0.8] -> Sa panahon sa kusog nga ulan, kinahanglan nga nga nalatang kui-an mga kasag-ananay nga paglan, na ang mga pag-an ulan.Nagatang nga k
+  [top_p_0.9_temp_0.8] -> Sa panahon sa kusog nga ulan, kinahanglan nga kon mga kapuad sa Kuiyan, ug nga nag-adtong nga kag-atan nga pag-dipay niini.
+  [beam_search_4] -> Sa panahon sa kusog nga ulan, kinahanglan nga mga mga mga mga mga mga mga mga mga mga mga mga mga mga mga mga mga mga mga mga
 
 PROMPT: Language adaptation on small models helps
-  [greedy] -> Language adaptation on small models helps to create a more sustainable environment.
+  [greedy] -> Language adaptation on small models helps to help to improve the quality of life of the people who are living in the country.
 
 
 
@@ -35,29 +37,10 @@ PROMPT: Language adaptation on small models helps
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-  [top_k_50_temp_0.8] -> Language adaptation on small models helps us to understand the nature and size of the plant and its characteristics. A new study found the species is adapted to the growing medium and variety of plants.
-
-
-
-
-
-
-
-
-
-  [top_p_0.9_temp_0.8] -> Language adaptation on small models helps to improve its ability to produce more products, and to increase its use of small models in the field. But a growing number of research projects have identified novel ways to improve its ability to produce small models
+  [top_k_50_temp_0.8] -> Language adaptation on small models helps to reduce the cost of manufacturing and provide a good source of income, but, unlike the low-cost microfactory, the microfactory is built around small models and small sizes, so,
+  [top_p_0.9_temp_0.8] -> Language adaptation on small models helps children to understand the importance of the art of art. This series is part of the National Geographic Society’s “Science & Culture Project’s “Science & Culture Initiative,�
+  [beam_search_4] -> Language adaptation on small models helps us to understand the nature of our culture.”””””””””””””””�
 
 === KV-CACHE BENCHMARK (use_cache=True vs use_cache=False) ===
-use_cache=True: elapsed=1.130s | throughput=35.41 tok/s | sample=Ang komunidad sa Sugbo nagtinabangay aron sa pagtong mga kini sa pagtong mga kini sa pagtong mga kini sa pagtong mga kini sa pagtong mga kini
-use_cache=False: elapsed=1.636s | throughput=24.45 tok/s | sample=Ang komunidad sa Sugbo nagtinabangay aron sa pagtong mga kini sa pagtong mga kini sa pagtong mga kini sa pagtong mga kini sa pagtong mga kini
+use_cache=True: elapsed=0.961s | throughput=41.62 tok/s | sample=Ang komunidad sa Sugbo nagtinabangay aron sa pagtong nga kon mga kon mga kon mga kon mga kon mga kon mga kon mga kon mga kon
+use_cache=False: elapsed=1.794s | throughput=22.29 tok/s | sample=Ang komunidad sa Sugbo nagtinabangay aron sa pagtong nga kon mga kon mga kon mga kon mga kon mga kon mga kon mga kon mga kon

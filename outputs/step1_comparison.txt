@@ -1,6 +1,6 @@
-Final training loss: 4.9740
-Eval loss: 4.6273
-Held-out perplexity: 102.24
+Final training loss: 4.7989
+Eval loss: 4.4288
+Held-out perplexity: 83.83
 
 === BEFORE LORA (BASE DISTILGPT2) ===
 
@@ -90,6 +90,6 @@ sakit: ['s', 'ak', 'it'] (3 tokens)
 Average Cebuano: 3.17 tokens per word
 
 --- TEXT GENERATION ---
-[Kumusta ka] -> Kumusta ka kapatayon sa kapatayon sa kapatayon sa kapatayon sa kapatayon sa kapatayon sa kapatayon sa kapatayon sa kap
-[Help me I] -> Help me Iga kini sa kini sa kini sa kini sa kini sa kini sa kini sa kini sa kini sa kini sa kini sa kini sa kini sa kini sa kini sa kini sa k
-[Nag unsa] -> Nag unsa sa kapatag sa kapatag sa kapatag sa kapatag sa kapatag sa kapatag sa kapatag sa kapatag sa kapatag sa kapatag
+[Kumusta ka] -> Kumusta ka kini sa kini sa kini sa kini sa kini sa kini sa kini sa kini sa kini sa kini sa kini sa kini sa kini sa kini sa kini sa kini sa kini
+[Help me I] -> Help me Ilan nga kapuha sa kapuha sa kapuha sa kapuha sa kapuha sa kapuha sa kapuha sa kapuha sa kapuha sa kap
+[Nag unsa] -> Nag unsa kini sa mga kini sa mga kini sa mga kini sa mga kini sa mga kini sa mga kini sa mga kini sa mga kini sa mga kini sa mga

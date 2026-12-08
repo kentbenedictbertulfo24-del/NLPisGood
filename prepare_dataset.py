@@ -75,7 +75,7 @@ def extract_readability_passages(read_ds) -> list[str]:
 
 
 def main():
-  output_dir = Path("datasets")
+  output_dir = Path("data")
   output_dir.mkdir(parents=True, exist_ok=True)
   output_file = output_dir / "cebuano_combined.txt"
 

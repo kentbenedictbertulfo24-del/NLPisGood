@@ -13,7 +13,7 @@ from transformers import (
 )
 
 MODEL_NAME = "distilgpt2"
-CORPUS_PATH = Path("datasets/cebuano_combined.txt")
+CORPUS_PATH = Path("data/cebuano_combined.txt")
 ADAPTER_DIR = Path("checkpoints/lora_cebuano_adapter")
 OUTPUT_DIR = Path("outputs")
 
@@ -106,7 +106,7 @@ def main():
       output_dir="./trainer_runs",
       per_device_train_batch_size=4,
       gradient_accumulation_steps=4,
-      num_train_epochs=2,
+      num_train_epochs=4,
       learning_rate=5e-4,
       logging_steps=25,
       save_strategy="no",
